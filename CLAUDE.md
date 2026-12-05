@@ -8,7 +8,7 @@ langue, collecte de données pour l'IA) : `D:\OneDrive\97 - IA\UrBizia - Anthrop
 conversation : `D:\OneDrive\97 - IA\UrBizia - Anthropic\Prompt de Demarrage.md`. Organisation du PC (anciens → nouveaux
 chemins) : `D:\OneDrive\00 - Identité du PC\Organisation du PC - à lire par Claude.md`.
 
-Le code vit ici (`D:\Dépôts\SpotSan`, hors OneDrive, ne jamais le recopier dans OneDrive) ; les documents du
+Le code vit ici (`D:\Dépôts\Anthropic\UrBizia\SpotSan`, hors OneDrive, ne jamais le recopier dans OneDrive) ; les documents du
 chantier vivent dans `D:\OneDrive\97 - IA\UrBizia - Anthropic\`.
 
 ## Ce que c'est
@@ -18,7 +18,7 @@ lecture seule, avis par étapes (un avis par personne et par lieu, amendable), p
 **« Signaler une Incivilité ou un Vandalisme »**.
 
 **Raison d'être pour UrBizia** : ce flux I&V (Incivilités et Vandalismes) constitue le jeu de données
-d'entraînement des modules d'IA en aval (IRUM aujourd'hui). La carte et la fiche ne sont que la façade — voir les
+d'entraînement des modules d'IA en aval (iruM aujourd'hui). La carte et la fiche ne sont que la façade — voir les
 règles générales, « Principe de collecte de données pour l'IA ». Toute décision touchant à la déclaration I&V
 (facilité, qualité et quantité des photos, tags servant de labels) passe avant le confort des autres écrans.
 
@@ -32,14 +32,12 @@ règle « IHM sous EkoMa »).
 
 ## Historique et noms (ne pas s'y perdre)
 
-- **PointSan est abandonné, remplacé par SpotSan.** « PointSan Mobile » (PWA mono-fichier) est devenu SpotSan v1
-  (renommé en 2026-08), puis la refonte « V2 » (Svelte, comptes, photos à 3 niveaux) a pris la place de v1 le
-  2026-08-29/30. « PointSan Desktop » est devenu **StatSan** (dépôt `GiBruGa/StatSan`) — voir son `CLAUDE.md`.
-- Ancienne v1 : dépôt `GiBruGa/SpotSan-v1-archive` (archivé, lecture seule) — dossier local `D:\Dépôts\SpotSan-v1-archive`.
+- Ancienne v1 : dépôt `GiBruGa/SpotSan-v1-archive` (archivé, lecture seule, pas de clone local).
 - Le « V2 » du plan de refonte (`docs/V2-PLAN.md`) est de l'histoire exacte, pas un nom de produit : l'appli
   s'appelle simplement SpotSan. Le numéro affiché (`APP_VERSION`, v9.0 au 2026-08-29) est celui de l'appli.
-- Les noms de buckets Storage `PointSan-Photos` (public) et `PointSan-Incidents` (privé) ont été conservés tels quels
-  (aucune migration pour un changement de nom cosmétique).
+- Identifiants techniques historiques : buckets Storage `PointSan-Photos` (public) et `PointSan-Incidents` (privé).
+  Leur renommage en `SpotSan-*` a été décidé le 05/12/2026 et sera fait par la fonction Liaisons ; ne pas les
+  renommer ici.
 
 ## Stack et commandes
 
@@ -81,7 +79,7 @@ Déploiement : GitHub Actions (`.github/workflows/deploy.yml`) construit et publ
 - `Sanitary_Reviews` : un avis par `(user_id, ub_id)`, `upsert` uniquement ; `configuration` (faits structurels) et
   `etats` (état, volatil) séparés. RPC `get_avis_summary(ub_id)` pour la synthèse.
 - `Incident_Reports` + `Incident_Report_Tags` (multi-tags), taxonomie dans `Incivilites_Taxonomie` ; l'usager ne voit
-  que les tags avec `propose_utilisateur = true`. Détails côté consommateur : `D:\Dépôts\IRUM\CLAUDE.md`.
+  que les tags avec `propose_utilisateur = true`. Détails côté consommateur : `D:\Dépôts\Anthropic\UrBizia\iruM\CLAUDE.md`.
 - Seule la clé `anon` (publique) est dans le code ; la sécurité repose sur RLS + `has_tool_access`. Jamais de clé
   `service_role` dans ce dépôt.
 
