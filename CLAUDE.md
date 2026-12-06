@@ -3,13 +3,13 @@
 Ce fichier guide Claude Code (claude.ai/code) pour tout travail dans ce dépôt.
 
 Règles de conception transverses (stack, nomenclature, identité visuelle / charte graphique, modèle d'accès,
-langue, collecte de données pour l'IA) : `D:\OneDrive\97 - IA\UrBizia - Anthropic\Regles Generales de Conception des Modules UrBizia.md`
+langue, collecte de données pour l'IA) : `D:\OneDrive\97 - IA\Anthropic\UrBizia\Regles Generales de Conception des Modules UrBizia.md`
 — à lire en premier, ce fichier ne couvre que ce qui est propre à SpotSan. Marche à suivre au démarrage d'une
-conversation : `D:\OneDrive\97 - IA\UrBizia - Anthropic\Prompt de Demarrage.md`. Organisation du PC (anciens → nouveaux
+conversation : `D:\OneDrive\97 - IA\Anthropic\UrBizia\Prompt de Demarrage.md`. Organisation du PC (anciens → nouveaux
 chemins) : `D:\OneDrive\00 - Identité du PC\Organisation du PC - à lire par Claude.md`.
 
 Le code vit ici (`D:\Dépôts\Anthropic\UrBizia\SpotSan`, hors OneDrive, ne jamais le recopier dans OneDrive) ; les documents du
-chantier vivent dans `D:\OneDrive\97 - IA\UrBizia - Anthropic\`.
+chantier vivent dans `D:\OneDrive\97 - IA\Anthropic\UrBizia\`.
 
 ## Ce que c'est
 
